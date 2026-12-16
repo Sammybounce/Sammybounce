@@ -1,8 +1,8 @@
-<h1 align="center">Hi 👋, I'm Samuel Omenyi Ocheribe</h1>
+<h1 align="center">Welcome To My Domain</h1>
 
-<!-- Top Banner (Image 3 style) -->
+<!-- Top Banner -->
 <p align="center">
-  <img src="./assets/banner.png" alt="Tech Stack Banner" width="100%" />
+  <img src="./banner.png" alt="Banner Image" width="100%" />
 </p>
 
 <!-- Profile Views Badge (Image 2 style) -->
