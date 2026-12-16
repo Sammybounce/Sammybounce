@@ -7,7 +7,7 @@
 
 <!-- Profile Views Badge (Image 2 style) -->
 <p align="left">
-  <img src="https://komarev.com/ghpvc/?username=Sammybounce&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Sammybounce&label=Average%20profile%20views%20daily&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
 <!-- Bio + Right-Aligned Coding Illustration (Images 1 & 3 style) -->
