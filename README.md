@@ -2,7 +2,7 @@
 
 <!-- Top Banner -->
 <p align="center">
-  <img src="./banner.png" alt="Banner Image" width="100%" />
+  <img src="./banner.jpg" alt="Banner Image" width="100%" />
 </p>
 
 <!-- Profile Views Badge (Image 2 style) -->
